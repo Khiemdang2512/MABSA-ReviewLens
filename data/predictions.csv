@@ -1,0 +1,285 @@
+review_id,review_text,aspect,sentiment,is_implicit,pred_aspect_multimodal,pred_sent_multimodal
+B08TZD7FQN,"Value for Money,Costlier than the original product, works somewhat same.,Bad quality.,Ok,Product is good,Poor quality re...",PRICE,NEGATIVE,False,COLOR_DESIGN,NEGATIVE
+B0BPBG712X,"Nice product,Best product for use in winter season,Amazing product,This devie is portable that majes its design fantasti...",PRICE,POSITIVE,False,COLOR_DESIGN,NEUTRAL
+B09P182Z2H,"Anyone can use it except your elderly folks. Does not come with instructions.,It’s good prodyct,Overall good,Works and g...",PRICE,POSITIVE,False,PACKAGING,NEUTRAL
+B08Y5QJXSR,"They will charge you an additional ₹300/- for installation.,Good,yes,Er hardik trivedi,Noise problem due to magnets insi...",CUSTOMER_SERVICE,POSITIVE,False,CUSTOMER_SERVICE,NEUTRAL
+B092BJMT8Q,"Best(Branded) Budget TV,A high-quality 4k Smart TV from Samsung,Received Defective,Got Replacement,Nice product but,Tv i...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B08QDPB1SL,"Does not fit the Duracell label,Very appropriate & long lasting cells,Uh should buy,Ok,Value for money,Great battery,Bad...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B09SZ5TWHW,"Not impressed with the purchase,👍,Good project,Gets small clean up jobs done efficiently,Does the job,Works okay,Warrant...",PACKAGING,NEUTRAL,False,PACKAGING,NEUTRAL
+B00AXHBBXU,"Not bad,Good for engineers.,Good,its great !,Good,200,Good,Superb quality - Good,I use this to solve my numericals and i...",COLOR_DESIGN,POSITIVE,True,COLOR_DESIGN,POSITIVE
+B08LPJZSSW,"Fantastic Cute Tripod, **Detailed Review**,Worth it purchase...,Good,Good But Could Be More Better.,Camera / phone holde...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B08BQ947H3,"Merges with the device, Ultra Thin, Smooth Sliding,Good for Privacy Concerns,Good product,RESEARCH PROPERLY BEFORE BUYIN...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B09RFC46VP,"Worth the price,Mi Smart Tv 32"" :- 7/10 average.,Worth using since 1.5 years,expect more from mi,Worth for money.,Good p...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B0BHNHMR3H,"Nice product as expected...,Very good quality 😊 love it,Its leaking product as small gap,Product is so amazing,The colou...",PRODUCT_QUALITY,NEUTRAL,False,PACKAGING,POSITIVE
+B09YLWT89W,"VALUE FOR MONEY PRODUCT WITH WORST AFTER SALES SERVICE FROM EUREKA FORBES!,Water Taste and TDS level and Filter age,Good...",PRICE,NEUTRAL,False,PACKAGING,POSITIVE
+B0B1YY6JJL,"Wonderful TV and Awful installation service from amazon,Acer Television Review,It's a good product for that price.,Good ...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B09P858DK8,"I like the product,Best product with good customer care,Best suction and decent plastic quality,Good product with good q...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE
+B0B4G2MWSB,"A well-priced product.,Lenthy cord.,Product is working as expected.,Lengthy cable, works for car dashcam,Product is okay...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B09YV575RK,"Its okay!,Good product,battery life is decent and call quality is impressive,battery is not good,Good product,Nice watch...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE
+B07H5PBN54,"Current issue in output water,Value for money,Great Product for Kitchen,Bakara product please don't purches,Awesomee,It ...",PRICE,NEGATIVE,False,COLOR_DESIGN,NEUTRAL
+B09VCHLSJF,"Decent product. Value for money.,Value for money,Improvements Needed,Everything thing good except the installation exper...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B0836JGZ74,"Ok product but not for winter,Easy to use,There's no support for the product . You will not get the warranty.,👌👌👌,Value ...",PRICE,NEGATIVE,False,COLOR_DESIGN,NEUTRAL
+B00BN5SNF0,"कुछ खास नहीं बस ठीक ठाक है,Not good for regular use,pathetic battery back up,good,Does as it should,Very pathetic batter...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B09TY4MSH3,"Not how original remote works,Chinese quality,It's okay.,good one,Works great with Firestick,Substandard Copy of origina...",PRICE,NEGATIVE,False,PRICE,NEGATIVE
+B086X18Q71,"Good machine,Machine is very easy to use after watching the tutorial video,Good product but.....,Costly product only,Sup...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B07WVQG8WZ,"Good product but not very useful.,Just OK,Good,Good for crepe fabric dresses & delicate clothing items,Here iam sharing ...",PRICE,NEUTRAL,False,PACKAGING,POSITIVE
+B08DCVRW98,"Better than original sony remote control,Good delivery time,Recommend to buy,Value for money but with other consideratio...",PRICE,NEUTRAL,False,PRICE,POSITIVE
+B0B16KD737,"Value for money!! But don't expect Flagship quality.,Good,Good product,Good,God,Value for money,Nice product,Youtub is s...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B08W9BK4MD,"Good,Product is good bt smell like hell.,Amazing,Good Bag ☺️,Good quality and quick delivery,Worth money,Good and big ba...",PRICE,NEUTRAL,False,PACKAGING,POSITIVE
+B09J2SCVQT,"Used almost for a month,User friendly product  worth the money.  The product working fast.,Very happy with cookwell serv...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B0B5GJRTHB,"Great Customer care experience..!!,Best in budget earbuds with some quality,Extremely high value for money,Worth for mon...",PRICE,POSITIVE,False,COLOR_DESIGN,NEUTRAL
+B07N2MGB3G,"Excellent OTG and even excellent price range👌👌👍👍👍,Good product,Very Good Product at its Price Range,Great to use and mak...",PRICE,NEUTRAL,False,PACKAGING,POSITIVE
+B0B15GSPQW,"Best(Branded) Budget TV,A high-quality 4k Smart TV from Samsung,Received Defective,Got Replacement,Nice product but,Tv i...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B09KRHXTLN,"Good product,Value for money,Auto cut is not working properly and fan continues even after auto cut...,Room heater,Worth...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B07YQ5SN4H,"Very good product,Good,Good,Good product,Not a quality product.,good,Not value for money,Great purchase. - Very good pro...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE
+B08QW937WV,"Good product,Very Useful in winter,Good product,Good product must buy.,Best for kitchen,Apperance,Best product😚,Good wor...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B00K57MR22,"Best mixer,Best value for money,सबसे जरूरी बात ये है के इसमे सब पिस्ता है चाहे पत्थर भी दाल दो।😂। https://youtu.be/WBPca...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B07JPJJZ2H,"Good product,Is worth the money you are paying for it,Good quality cable,Go for it!,Nice product☑️,Good buy,You can trus...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B00LVMTA2A,"Excellent Product,Good,👍,Meets purpose,Nice battery,Good,Value for money,Works flawlessly - Made in Indonesia, (thankful...",PRICE,POSITIVE,False,PACKAGING,NEUTRAL
+B084N133Y7,"Perfect product,Better than the original cable,Better then original,Good,The Very Best,Works absolutely fine,Charging is...",PACKAGING,POSITIVE,True,COLOR_DESIGN,POSITIVE
+B07Z51CGGH,"Nice product,Value For Money and Easy to use,Good but creates noise,Average product,Good product,The product is good and...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B09YLX91QR,"GOOD,Thank you  Amazon very good charging cable,Good,Very good product,good quality,Very Good Product,This is fast charg...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B078JBK4GX,"Good product,Excellent product,Good pruduct as of now.. 👍,Best product,Happy with the product,Compact product,Must buy i...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B09MTLG4TP,"Good one,It’s effective,Amazing product for lint removal,Must for every household,Best use,Amazing product,Good product ...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B09CTRPSJR,"Good Product,Good,Excellent Product!,Please check before replacing...,Save Trees,overall, a good buy,Save tree,Very nice...",PACKAGING,NEUTRAL,True,PRODUCT_QUALITY,NEUTRAL
+B09BCNQ9R2,"Good,Good,Worth buying and easy to use,Good,Great product for Ipad Pro,Super,It was good to use and also its fasttt.,Bes...",PRICE,POSITIVE,False,COLOR_DESIGN,NEUTRAL
+B08444S68L,"This is best,It's okay for a naive user,Good for the price.,Good,Excellent Product. Easy to operates.,best features in p...",PRICE,POSITIVE,False,COLOR_DESIGN,NEUTRAL
+B09W5XR9RT,"Very good product.,Using as a spare cable in car,Sturdy, Durable, Fast Charging!,Good brand,It’s like original apple cab...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B01M5B0TPW,"Good product,I haven't received my warranty bill inside,Whisking attachment not received,Awesome,Great Product! Go for i...",PACKAGING,POSITIVE,False,PACKAGING,POSITIVE
+B00NH11PEY,"Nice,good,Paisa vassol,Sturdy and long.,Good for the price and great quality.,Works as expected,Good,Good - Sufficient l...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B002SZEOLG,"Works on linux for me. Get the model with antenna.,Does what it say but other brands available at lesser price,Easy Hand...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B09T37CKQ5,"good till now,Good,An additional charger same as ORIGINAL .,Good adapter,Best,okay okay,Good,Good product - i use it for...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B097XJQZ8H,"Worth for money and best customer service.,Good buy,Helpful.. customer care amazing,Good performance with less space,Bes...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE
+B0BDRVFDKP,"Fake Product,Costly but excellent quality,Storage good but don't know how to Activate warantee??,Good for use,5 stas nah...",PRICE,POSITIVE,False,PRICE,POSITIVE
+B09L8DT7D6,"Poor plastic Material but it works.,Very cheap material but it works...,Good one,Working on par with original,Working we...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE
+B09KH58JZR,"Fast charging cable,Good product,Don't buy,Excellent design and Material quality,  Amazing Charging speed,it support's f...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B08461VC1Z,"Nice looking and good finish deskmat,Premium product compared to other desk mats,Nice deal! Go for it,Good desk mat,Feel...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B07WHSJXLF,"Good phone , little expensive,Buyers Beware,I bought this mobile at 18k, worth on that price.,satisfied with the product...",PRICE,POSITIVE,False,PRICE,POSITIVE
+B07XJYYH7L,"Its slow in charging,Ok product,Looks good, but charges slow,very slow charing.,Poor quality, iPhone part will last for ...",PACKAGING,NEGATIVE,True,COLOR_DESIGN,NEUTRAL
+B01MY839VW,"Worthy,Love this product,Good,Good,It can be used for two years,👍,Best in this price, will serve the purpose you bought ...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B07WGMMQGP,"It controls Brightness automatically whenever u go in dark place or in sunlight.,Good in gaming,Touch not good,Good mobi...",PRICE,NEUTRAL,False,PRICE,NEUTRAL
+B08CGW4GYR,"Ok ok product,Great Tool for Kitchen,Easy and handy,Different frother machine,not as per images,Not good as I thought.,p...",PRICE,NEGATIVE,False,PRICE,NEUTRAL
+B097ZQTDVZ,"When you can’t find the original this comes handy.,No voice communication,Acceptable for the price,Bad finish, but good ...",PRICE,NEGATIVE,False,PRICE,NEGATIVE
+B09R1YFL6S,"Best performance, Best in such that cost..,Nice,Not good,Nise product best use into winter ❄️❄️,Deamig,Durability,The ai...",PRICE,NEGATIVE,False,PRICE,NEUTRAL
+B09V175NP7,"Ideal Product,Ok,उपयोगी एवं संतोषजनक,Ok in this price range,Battery,It is a good watch,Nice watch,Average - This was ind...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B0B5KZ3C53,"In one use there is a burning spot in level of cooker.,Great product but having some minor concerns,साथ मे इसके सहायक पॉ...",PRICE,NEGATIVE,True,COLOR_DESIGN,POSITIVE
+B09XJ5LD6L,"Received defective phone and running from one customer care to another to replace the phone,Honest opinion.,Worth the mo...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE
+B09N3BFP4M,"Ok,A good water heater,Easy to use inverter,Good product,Screw missing,Nice,Gd product from amazon,Good purchase but cos...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B09YL9SN9B,"Good tv and features in this budget.,Genuine products,Offers a lot of functionality for 32 inch,Best Buy under Rs. 16000...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B0BNDRK886,"Compatible with pureit classic g2,Very good product,Best item in best price.,Good,Good one,Nyce product,Good Item With P...",PRICE,NEUTRAL,False,PRICE,NEUTRAL
+B08Y55LPBF,"Worth the price,Mi Smart Tv 32"" :- 7/10 average.,Worth using since 1.5 years,expect more from mi,Worth for money.,Good p...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B07QHHCB27,"Good product,Working fine,Best hand blender,Good product,Nice product,Good Product,Nice gadget for simple use.,Defected ...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B0BMXMLSMM,"Super charger in lapster,Best among the rest,Classy product and authentic one,Excellent product,Worked fine ,thank you,S...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B07WDK3ZS2,"Good phone , little expensive,Buyers Beware,I bought this mobile at 18k, worth on that price.,satisfied with the product...",PRICE,POSITIVE,False,PRICE,POSITIVE
+B0B9RZ4G4W,"In this price worth to go for,First Impression: Looks elegant and sturdy with classy design.,Quality product,Good,Best p...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE
+B098T9CJVQ,"A little weak but over all good,Value for money!,Not working,Nyc product,Good,Average quality product,Very good product,...",PRICE,NEGATIVE,False,PRICE,POSITIVE
+B07D8VBYB4,"Good,Power and performance,Very useful and powerful juicer,Best quality,WORLD CLASS JUCER MIXER GRINDER,Industrial grade...",CUSTOMER_SERVICE,POSITIVE,False,CUSTOMER_SERVICE,POSITIVE
+B09MT94QLL,"Nice product in this range,After 3 month of using ,,observed decorative ,less noise upto medium speed ,overall OK .,Best...",PRICE,POSITIVE,False,COLOR_DESIGN,NEUTRAL
+B075DB1F13,"Good rechargeable battery,Seems to be good,Nice,Build quality,Good,Met expectations,Good,Good charger - A good battery s...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B0856HNMR7,"Best quality & value for money,Great sound quality,Atif,Value for money,Good one at this price range,Good Headset,Good f...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B0B53QFZPY,"just a watch not smart one... all features are to make fool of  you,Worst watch, connecting problem with phone nd automa...",PRICE,NEGATIVE,False,COLOR_DESIGN,NEUTRAL
+B0BMGB2TPR,"Get it with bundled discounts.,Heating & Touch screen,Buy for normal usage. NOT FOR CAMERA,The phone is a good device an...",PRICE,POSITIVE,False,PACKAGING,NEUTRAL
+B09TWH8YHM,"THE PERFECT PHONE – FOR MY REQUIREMENTS,Galaxy M33 5G a mixed bag of Affordability - I would not consider buying an i-ph...",PRICE,NEUTRAL,False,PACKAGING,POSITIVE
+B08L879JSN,"Good monitor in this price range,My Best Buy in 2022,Average product for daily use. And some gaming.,its a good 1080 mon...",PRICE,POSITIVE,False,COLOR_DESIGN,NEUTRAL
+B0B7B9V9QP,"Vu brand superb quality,Value for price,Thik hai but android nahi hai,Good model for entry level 32"" TV need.,Good produ...",PRICE,NEUTRAL,False,PRICE,POSITIVE
+B08DDRGWTJ,"Worth for money - suitable for Android auto,Good Product,Length,Nice,Original,Very good quay Cable support fast charging...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B00NH12R1O,"High price,Good quality,Go for it,3.0,Thank you Amazon,Awesome buy,Ok,Nice product - Price is high in respect of product...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B00O24PUO6,"Best in this range,Product is gud but shipped damaged product but new 1 is gud,Good but should be more better from compa...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B0B3RS9DNF,"7-8/10, Decent, good for day to day use,Good choice under budget of Rs2000,Average product.,Budget friendly,Overall it's...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B09CMP1SC8,"Good product,Its good, but micro usb doesn't fit my phone.,Good and useful item,It is very best cable,good,2 in 1 Chargi...",COLOR_DESIGN,NEUTRAL,True,COLOR_DESIGN,NEUTRAL
+B08VFF6JQ8,"Fine,Difference between this and a 15W is not that big,Original product,Fast charging👍,Good for Google Pixel 6a,Best a b...",PACKAGING,POSITIVE,False,PACKAGING,POSITIVE
+B098QXR9X2,"The first light  Is not working idk why,Pretty device,Good product,A GOOD INVESTMENT,Too bulky,This power bank full char...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B07ZKD8T1Q,"Cute one,Received today and installed.Observing performance.,Provides 1-30 to 2 hours backup,Perfect modem and router UP...",PRICE,POSITIVE,True,COLOR_DESIGN,NEUTRAL
+B00PVT30YI,"Coffee Filter,Just go for it!,Happy with the product,If you drink 1 or 2 cups of coffee a day, this's it,Works well! But...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B08K36NZSV,"👍,Good product,nice product,Satisfied,Value of money,Good filter,Excellent product,Overall this is a good product. - 👍,G...",PRICE,POSITIVE,False,PRICE,POSITIVE
+B09NJN8L25,"Worked on iPhone 7 and didn’t work on XR,Good one,Dull Physical Looks,Just Buy it,Go for it,About the product,Get chargi...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B07XCM6T4N,"Product is very good , but delivery was not quite good,Overall good.,Average to good,Stability should have been better.,...",PRICE,POSITIVE,False,PACKAGING,NEUTRAL
+B009LJ2BXA,"Headset,Overall a good product. Sound quality and mic quality is quite satisfactory,An ordinary headphone, though its fr...",PRICE,NEGATIVE,False,COLOR_DESIGN,NEUTRAL
+B08HV25BBQ,"nice product,Great watch,Ok ok,Nice 👍,Thik thak,Avarage,Smart watch,They can improve more - I really like this product. ...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B0BP7XLX48,"Good,Superb quality,Good products  nice one,Working well with iphone11.,I always rely on this companys products , so ver...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B07Y1RCCW5,"Water heating not good as per standard,నాకు ప్రొడక్ట్ ప్లగ్ డామేజ్ అయింది ఇప్పుడు రెండు నెలలు అయింది నాకు ప్రొడక్ట్ ప్లగ...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B0B56YRBNT,"WORST PHONE EVER! Read this before you buy it,Value for Money meeting all smart phone requirements,In this range perfect...",PRICE,NEUTRAL,False,PRICE,NEUTRAL
+B07K2HVKLL,"Nice product,Product not Quality donot buy,Wonderful product,Power Indicator is Missing,Excellent product,Value for mone...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B0B1YVCJ2Y,"Wonderful TV and Awful installation service from amazon,Acer Television Review,It's a good product for that price.,Good ...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B08H673XKN,"Superb,Quite efficient,Go for it,Very nice,Noisy but works good.,Powerful grinding,Satisfied for the time being.,Solid p...",PRICE,POSITIVE,False,PRICE,NEUTRAL
+B0BQ3K23Y1,"Oratech Best Coffee Frother,Great,My review about Oratech Coffee Frother for milk,Good product,Easy to use 👍,Good produc...",COLOR_DESIGN,POSITIVE,False,COLOR_DESIGN,NEUTRAL
+B0BNVBJW2S,"Feature Wise OK at this Price But Sometimes call screen not come on the display of Watch,Problem with connection.,Good,G...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B09MB3DKG1,"Broken product,working related issue,Satisfactory,The product needs to be checked for defects  before despatch to custom...",PRICE,NEGATIVE,False,PACKAGING,NEUTRAL
+B08GYG6T12,"Good Product But Spped Upto 30mbps,Nice,Regarding Card,Excellent SDCARD,Good,Fake product,Good,working fine read/write s...",PRICE,POSITIVE,True,COLOR_DESIGN,POSITIVE
+B081NHWT6Z,"Worthy product,Very good generic remote for Samsung LED/LCD TV.,Working👍,Overall good,Good built quality,Durability is m...",PRICE,NEUTRAL,False,PRICE,POSITIVE
+B003B00484,"Works Good,Perfect replacement cell for trimmer,Wow,As they said in ad worth it,A good product,Fit for phillips trimmer....",PRICE,POSITIVE,False,PRICE,POSITIVE
+B097R45BH8,"Overall good performance,No things,Nice product,Good deal with Bajaj . It compact & less area coverage.,GOOD,Fast delive...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B07F366Z51,"Useful item,OVERALL NOT VERY BAD,Good quality,For the price ok.,GOOD PRODUCT,Review,Good quality,Short cord and narrow m...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B00LM4W1N2,"So good ,nice looking,Value for money and a nice product,Awesome Product,overrated,Really good,Good,It is very good 👍,Go...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B0117H7GZ6,"Install CSR Driver For Advanced Features + Stability (More Than Just Bluetooth),Thik h,Driver installation CD was missin...",PRICE,NEGATIVE,False,PACKAGING,POSITIVE
+B0B9XN9S3W,"Value for Money,Good product,Great excellent picture quality,value for money,Worth for the money,Good,100% Value for mon...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B08235JZFB,"Good,Very lightweight and good looking,good,So far so good,Nice 👍,Average,I think is this 1000 watts? Produce 750 watts....",COLOR_DESIGN,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B096VF5YYF,"NOt worth the money,Good budget smart watch with Alexa,👍,Good product,I don't have flashlight function and speaker is no...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B07JW9H4J1,"Satisfied,Charging is really fast,Value for money,Product review,Good quality,Good product,Good Product,As of now seems ...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B01J1CFO5I,"Good product,Good quality,Good,Great mouse pad,Good worth the money.,Works flawlessly for many years,Nice mouse pad,Qual...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B087JWLZ2K,"(after nearly one year use) Value for money TV, except for the sound,Spectacular Specification, Build Quality, and Perfo...",PRICE,NEUTRAL,False,PACKAGING,POSITIVE
+B09NKZXMWJ,"Worked on iPhone 7 and didn’t work on XR,Good one,Dull Physical Looks,Just Buy it,Go for it,About the product,Get chargi...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B00KRCBA6E,"Good product,One month is gone,How to buy lights extra ??????????,Best product,Waste product I received a broken product...",PRICE,NEUTRAL,False,PACKAGING,NEGATIVE
+B00TI8E7BI,"3,Sturdy and Works Flawlessly,Excellent 👍,Really Good Product,Cord is very small,Plug size is bigger now, comes with 15A...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B08498D67S,"Good keyboard with some cons,Wrist pain,Worth buying....!,Acceptable,Value for money,The silver coating came off after 3...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B09G2VTHQM,"Very easy to use curd maker,Excited to try it,Good product to settle hassle free yogurt,Checking now,Good Product at thi...",PRICE,NEUTRAL,False,PACKAGING,POSITIVE
+B08243SKCK,"Bht hi achi hai aur usefull b..thanx amazon....mgr aap delivery charges khatam karen, plzzzzzzp.,Good quality products,G...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B07WMS7TWB,"All your questions answered in this review,Just fine for the price,Its okay okay according to price.,Good for winter tim...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B09KNMLH4Y,"The Best Purchase,Very useful product,Good products,Very handy to remove lint,Good product,Good product,Good,It's worth ...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE
+B01GFTEV5Y,"It helps to know about what it can and can't do while purchasing.,Good but slightly slow,Product good but its take long ...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE
+B07L5L4GTB,"Got it for 280/309MRP in amazon sale,Easy Installation!,Original,Good,Orignal product,Ok,Excellent,Original - Cheap & be...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B00NH13Q8W,"Nice,good,Paisa vassol,Sturdy and long.,Good for the price and great quality.,Works as expected,Good,Good - Sufficient l...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B07DJLFMPS,"Best,genuine,Nice product,Good product,Value for money,Good,worth of purchase,Good 👍 - Best wishes,brought it online as ...",PRICE,NEUTRAL,False,PRICE,POSITIVE
+B09QS9X9L8,"Excellent Phone in the budget segment,Best value for money... But afraid of future MIUI updates.,Don't purchase it as ca...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B07YTNKVJQ,"Worth for money - suitable for Android auto,Good Product,Length,Nice,Original,Very good quay Cable support fast charging...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B09HSKYMB3,"Good,Ok,Nice product in this range,1.Camera is not good. Not matching up to 13mp,Overall good,Good mobile at reasonable ...",PRICE,POSITIVE,False,PRICE,NEUTRAL
+B0B86CDHL1,"It worked well for some days later it is not working , I want it to replace.,Extremely fine,Superb product,This is very ...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B09JFR8H3Q,"RO filter candle,Good product and fit perfectly,Thermacol product,Excellent product,Quality is good, I always buy this,N...",PRICE,NEUTRAL,False,PRICE,NEUTRAL
+B09XB8GFBQ,"Good.,Best at the price,Good phone,NICE,Value for money,ठीक-ठाक hai ☺️,Overall review,Good - Camera and display is very ...",PRICE,NEUTRAL,False,PRICE,NEUTRAL
+B0B296NTFV,"Noisy clicks - otherwise fine,nice one,Portronics ""An New Player in the Field"".,Good Built Quality & Smooth Experience,G...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE
+B07Z1Z77ZZ,"Quality is too good,My laptop feels protected 🤣,Quality is Good but should cheaper as per matirial,Nice color and materi...",PRICE,POSITIVE,True,COLOR_DESIGN,POSITIVE
+B00GZLB57U,"Good product,4 star overall,Good, nice worth it,Good cable,Good product,Reasonable price, good quality.,amazing,PERFECT!...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B01N6IJG0F,"Good health product.,The best dry iron I have owned in last decade!,Value for money,Good,Bang on budget,Bad,light weight...",PRICE,NEUTRAL,False,PACKAGING,POSITIVE
+B09XBJ1CTN,"Item is good.  No issues at all.,Charging is good but cable quality not good,Good,It does the job,Decent and durable fas...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B083P71WKK,"Nice,Good Quality,Good product,Product is good but some issues with it,Good,Good product.,Good and easy to use,Good one ...",PACKAGING,POSITIVE,True,COLOR_DESIGN,NEUTRAL
+B078G6ZF5Z,"Good,NICE 👍 IN VALUE.PARACASED ON TWO OLY,Working fine,Good product,Good one,Good one,Very good product,Decent product, ...",PRICE,NEUTRAL,False,PRICE,NEUTRAL
+B07KSMBL2H,"It's quite good and value for money,Works well,Hdmi cable,Value for money,All good,Gets the job done,Delivery was good,T...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B09BL2KHQW,"Good product,Delivery at door step,Price is greater than printed price.,Original spare part,Original product,Sediment fi...",PRICE,NEUTRAL,False,PRICE,NEUTRAL
+B08CS3BT4L,"An unbiased look at the Kodak TV,Sound good,It's really worthy and the most affordable,Not bad!!!,a value TV for the pri...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B07VNFP3C2,"Good Product Worst Delivery,Overall is ok but outer steel kafi hot 🔥 ho jata he,jo kids k liye kafi harmful he,Nice prod...",PRICE,NEUTRAL,True,COLOR_DESIGN,NEUTRAL
+B09YLXYP7Y,"GOOD,Thank you  Amazon very good charging cable,Good,Very good product,good quality,Very Good Product,This is fast charg...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B00LY17RHI,"Good Pen at Low Cost,... have been reading about this pen which I would like to answer,Decent (at this price),Very nice....",PRICE,NEUTRAL,False,PACKAGING,POSITIVE
+B0B21XL94T,"A Good Product overall and value for Money,Am not happy this product... Not completed installation... Am very dispointed...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B08PKBMJKS,"Working fine but cheap quality,Original but small,ನೀವು ಕಳುಹಿಸಿದ ವಸ್ತು ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತಿಲ,Sturdy,Good,Works perfectly...",PRICE,NEUTRAL,False,PACKAGING,NEGATIVE
+B0BDG6QDYD,"Good product for this price...go for it,Nice,Very nice,Value for money,Electry consumption is high,Value for Money,Aweso...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B082T6GVLJ,"Exchange of the cable,Go for it !!,It works and it is worth,Superab,Works Well and Durable,Very nice product.,Gud produc...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B08KRMK9LZ,"Good,Its a good alternative apple pencil,Good,Value for money,Ok,Good performance,perfect fit for AMAZON BASICS (Pencil)...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B09Z28BQZT,"Good product but little costly,Very sturdy and easy to handle and carry,Ok,Good one but not exactly like shown pictures,...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE
+B07XJWTYM2,"Original review 👍realme buds🎧,Please Read The Whole Review For All the Details & Decide Yourself...,Good,Ful HIGHHHHHHHH...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B0B9XLX8VR,"Good TV for the price. (But my experience was not perfect),Good but not best  @!@,Decent tv for the price but misses on ...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B01N4EV2TL,"Good for typing, compact,Good product but bad packing,liked it,No caps lock light,All good, except the tiny dongle which...",PACKAGING,POSITIVE,False,PACKAGING,POSITIVE
+B0B1F6GQPS,"Noise cancellation is just a hype,Okay,Sound,good quality of sound and battery backup is also good.,Ok,Good product on t...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B09H34V36W,"Worth Buying,Very good,Good and sturdy room heater with compact design.,Inalsa Hotty Heater,Good for winter,Don't buy it...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B08J7VCT12,"Good,Nice,Good product 👌,Get's the job done.,Kent 16068 Zoom vacuum cleaner is very good to use and easy to clean and ch...",COLOR_DESIGN,NEUTRAL,True,PRODUCT_QUALITY,NEUTRAL
+B08497Z1MQ,"mast mouse hain,Awesome and cheap for gaming mouse,sensitive as I expected,Mouse gaming,Build quality is very worst,awes...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B0BPCJM7TB,"Nice frother,Nice product I like this product,Best,Very low power and quality,Good quality,Waste of money,Awesome,Satisf...",PRICE,NEUTRAL,False,PRICE,POSITIVE
+B0B7FJNSZR,"Gud product and gud service,Good product in this range.,Useful,Good,Water taste is good and installation also done on pr...",PRICE,POSITIVE,False,COLOR_DESIGN,NEUTRAL
+B01L6MT7E0,"Good Performing Air Purifier at a Decent Price,Value for money,Nothing earth shaking about this product!,It is good,Grea...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B098NS6PVG,"A Good Braided Cable for Your Type C Device,Good quality product from ambrane,Super cable,As,Good quality,Good product,i...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B09JN37WBX,"good,Overall good product but got stop inbetween there is some gap for long term use.,Perfect,Useful,Must buy,Overall ni...",COLOR_DESIGN,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B088ZTJT2R,"Needs accessories,Gets water hot in under 10 mins,Slightly disappointed,Useful,Value for your money,Havells water heater...",PRICE,POSITIVE,False,PACKAGING,NEUTRAL
+B07LGT55SJ,"Satisfied,Charging is really fast,Value for money,Product review,Good quality,Good product,Good Product,As of now seems ...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B083RD1J99,"Good Quality Mouse,good,Good product for its price and warranty.,Not the best but does the job,Okayish,Go for it,really ...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE
+B09Q5P2MT3,"Worthy and most affordable - Great TV,Good product,It's really worth the money but,Better product in this budget,Product...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B08SCCG9D4,"It's just good !,Good for WFH,Works according to needs,Great product for beginners,Good for beginners,Very nice product,...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B08H21B6V7,"Ok phone,Good Basic Phone,Nice one,Hghjk,Good one,Nokia 150,Listen to this before buying..,Good produt - Audio contains ...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B0B3XY5YT4,"Love Amazon but lg is misleading,Amazing product,Worst service from LG,Good,Simply beautiful,Satisfied with the TV,Great...",PRICE,POSITIVE,False,PRICE,POSITIVE
+B013B2WGT6,"Very light weight. Almost accurate measurements.,Easy to use and on point!,Highly recommend product..just need some mino...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B00CEQEGPI,"Great keyboard, average mouse.,Good for daily use,Mouse is too small in size to use and getting pain,Must buy this for n...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B08JW1GVS7,"Handy, premium and fast charger but just 2 outputs,Don’t give much back up,Lightweight heavy duty but charging speed les...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B07W4HTS8Q,"Value for money,Goods,Pipe is not dilevered with gysure,Product is good but warranty service follow up is hectic & custo...",PRICE,NEUTRAL,False,PRICE,POSITIVE
+B07FL3WRX5,"Compact and powerful but alot of plastic,Overall good,Good product.,Superb product,Effecient and affordable product,Wond...",COLOR_DESIGN,NEGATIVE,False,PACKAGING,POSITIVE
+B08CHZ3ZQ7,"Very good mouse Under 500,pretty good gaming mouse,very good in this budget,Really comfortable,good mouse just plug and ...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B08CF3B7N1,"As good as original,Decent,Good one for secondary use,Best quality,GOOD,Amazing product at a mind blowing price!,Nice Qu...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B09T2S8X9C,"Solid phone, worth considering,Good Phone,Overall decent product,Apart from the camera everything is fine,Product is goo...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B097JQ1J5G,"Average usb hub,Inferior quality goods,its CHEAP,Built in quality is low,Ok,Finish is not very good,Recieved damage piec...",PRICE,NEGATIVE,False,PACKAGING,NEUTRAL
+B0789LZTCJ,"Good product,Good one,Nice,Really nice product,Very first time change,Good,Fine product but could be better,Very nice it...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B09NHVCHS9,"Worked on iPhone 7 and didn’t work on XR,Good one,Dull Physical Looks,Just Buy it,Go for it,About the product,Get chargi...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B09MT84WV5,"Good deal,Looking is fake product... Storage capacity 58gb.. Menstion64gb.,A nice gadget.,Nice and good,Trusted brand,wi...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B07YFWVRCM,"It's a good product but it could have been better,OK ok,nice choice,Imou Ranger 2 WFi Camera,Very good,Two side communic...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE
+B076VQS87V,"All fine but the cord is too short,Good quality,Great quality go and buy...,Stand nahi hota hai gir jata hai,Good iron a...",PRICE,POSITIVE,False,PRICE,POSITIVE
+B077BTLQ67,"Overall its good product,Heater is Slow,Small but useful !,Average product quality,Working Good,just missing temprature ...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B00NH11KIK,"Functionality as described,Working,Great USB in budget,Good,Good,It just works,Works with my Casio ct-x700 well,Still wo...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B0994GP1CX,"Quality,It's not fitting on keyboard,Transparency is not too good,Cost worthy,Just okay,Good quality,Workable,Durability...",PRICE,NEGATIVE,False,PACKAGING,POSITIVE
+B00LP9RFSU,"Pack of two but only one compatible,Using the product regularly,Price  is very high.,Very poor quality,Good,Good product...",PRICE,NEUTRAL,False,PACKAGING,POSITIVE
+B09Z6WH2N1,"Very useful,Very useful item to make your phone cables long lasting,Price can be reduced as this product is not worth fo...",PRICE,POSITIVE,False,COLOR_DESIGN,NEUTRAL
+B06XR9PR5X,"Good Quality Product,Good Product,Good,Perfect HDMI coupler,Very Good Connector,Does the job,Product is good but not wor...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B09MQ9PDHR,"Size of heater is small,good product,Power Cord is too short. How and where to use it? Do I spend further on Extension B...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B07TMCXRFV,"Good product, set quickly on screen.,Go for it,Quality is Awesome,Seems okay,Good product,fingerprint magnet, great valu...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B06XFTHCNY,"Good Built Quality Product.,Good quality cable,Useful product but plz check the output ports in ur tV,Nice product,Good,...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B0B61GCHC1,"Good product,Good,  work fine,Thickness of cable to be reduced.,Morho,This product is very good.,original product,USB ke...",COLOR_DESIGN,POSITIVE,True,COLOR_DESIGN,POSITIVE
+B0B5LVS732,"Sumit Nath,For the price, it is a good purchase but can be better,Happy with product...,It's really smart with elegant d...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B0814P4L98,"Good buy,Item is good and recommendable,Worth the money,Satisfied,Good quality storage bag,Very useful,Good product,Not ...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE
+B07WG8PDCW,"Good,Good product,Charging well but build quality could be better,Quite nice,Good quality product,Ok,Good Purchase,Built...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B0B86CDHL1,"It worked well for some days later it is not working , I want it to replace.,Extremely fine,Superb product,This is very ...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B00Y4ORQ46,"Good product but low quality at less price,I took for meetings and it working well.,Good but built quality ok,Problem wi...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B0B2931FCV,"Good price good quality,Good for Music, Bad for calls,Calling experience is bad. Person on other end don't get clear voi...",PRICE,NEGATIVE,False,COLOR_DESIGN,NEUTRAL
+B008IFXQFU,"Works on linux for me. Get the model with antenna.,Does what it say but other brands available at lesser price,Easy Hand...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B07KRCW6LZ,"Dual Bandwidth,It's good,Simple and effective,Easy plug and play,Only 200mbps support,Great Device for Old Laptops,Good ...",COLOR_DESIGN,POSITIVE,True,CUSTOMER_SERVICE,POSITIVE
+B09Z6WH2N1,"Very useful,Very useful item to make your phone cables long lasting,Price can be reduced as this product is not worth fo...",PRICE,POSITIVE,False,COLOR_DESIGN,NEUTRAL
+B09NNHFSSF,"Great product,Excellent,Good one,Nice product,Its worth money,2 month,Good produot,Awesome - Great product.. go for it,V...",PRICE,NEUTRAL,False,PRICE,POSITIVE
+B09L8DSSFH,"Overall Good,Works well. Will comment on durability after using it for a few months.,Nice product,Channel button doesn't...",PRICE,NEGATIVE,False,COLOR_DESIGN,NEGATIVE
+B078V8R9BS,"good,Nice product,Worth for money,Good product,Very good,Does what is needed to do,Good product,Nice kettle in 699 rs - ...",PRICE,POSITIVE,False,PACKAGING,NEUTRAL
+B07XLCFSSN,"Good,Worth to buy,Great value for price,Good product,Nice product.,Reliable and worth it!,Much more sturdy and durable t...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B087FXHB6J,"Worth Buying !,Good one for the offered price,Good one in that budget,Good one.,best at that price.,good,Ok,Very good pr...",PRICE,NEGATIVE,False,PRICE,POSITIVE
+B08MCD9JFY,"Average:/ Works but light is not that attractive.,Photo graphy,Easy to use,Easy to handle,Easily portable,good,Quality a...",PRICE,NEUTRAL,False,PRICE,POSITIVE
+B07TTSS5MP,"Good product 👍,Value for money,Does the job which is intended from it,Nice product..,कीमत के अनुसार अच्छा उत्पाद है।,Not...",PRICE,NEUTRAL,False,PRICE,NEUTRAL
+B096MSW6CT,"Good speed for earlier versions,Good Product,Working good,Good for the price,Good,Worth for money,Working nice,it's a re...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B07MKFNHKG,"Firestick plugging in issue, otherwise a good deal,Cheap & Best Product,Low budget led tv,Nice tv,Very. Good,Why is the ...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B0B15CPR37,"Best(Branded) Budget TV,A high-quality 4k Smart TV from Samsung,Received Defective,Got Replacement,Nice product but,Tv i...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B09VH568H7,"Good product, worth it,Not worthy to buy,good ok to use,Very nice product,Useless product,Very poor quality,Within 10 da...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B09H39KTTB,"Nice product.... Works well... Satisfactory purchase....,Not original Samsung remote,Nice,Not a bad deal,very good,Plast...",PRICE,NEGATIVE,False,COLOR_DESIGN,POSITIVE
+B0BHVPTM2C,"Good product but one-leg-rubber missing,Stong and sturdy,Good,Height Adjustable,Superb,Value for money,fabulous,A valuab...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE
+B078JDNZJ8,"Worthy, best for bucket bathing:,Water heater that does the job right,Works as promised and the installation was quick.....",PRICE,POSITIVE,False,PACKAGING,NEUTRAL
+B09LD3116F,"Excellent CCTV WiFi Camera made in India,Great Camera for keeping an eye on pets...,Working Perfectly,Great product,Dece...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE
+B08VB2CMR3,"Good,Amazing phone,Nice mobile ... But Amazon very low service.. every product,Value for money,Good prpduct,Good,Overal ...",PRICE,POSITIVE,False,PRICE,NEUTRAL
+B07JW9H4J1,"Satisfied,Charging is really fast,Value for money,Product review,Good quality,Good product,Good Product,As of now seems ...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B096NTB9XT,"Usable,Good,Awesome,Satisfied,Purifier,Beware to buy it from online,Very Good Quaility,Easy to install - Good service,Go...",PRICE,NEUTRAL,False,PRICE,POSITIVE
+B01N6LU1VF,"It takes Forever - to transfer anything. Maybe I - misunderstood ""Ultra"" or somebody missed ""Ultra-Slow"" in the model ta...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B082LZGK39,"A Good Braided Cable for Your Type C Device,Good quality product from ambrane,Super cable,As,Good quality,Good product,i...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B0B59K1C8F,"Not so Worth it,It is only for one use so as per me it's so costly,Not useful for pet hair,Good but one roll is availabl...",PRICE,NEGATIVE,False,COLOR_DESIGN,NEUTRAL
+B01LY9W8AF,"Nice product,Ok,The lid could be more sturdier. Very thin plastic.,Not very good,Fine,Excellent product,Quality,Very goo...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B091V8HK8Z,"Good at this budget,Good product,Cord length,Cord length is too short,Product is good,Power cable is too short !!!,Value...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B08L5FM4JC,"Fake Product,Costly but excellent quality,Storage good but don't know how to Activate warantee??,Good for use,5 stas nah...",PRICE,POSITIVE,False,PRICE,POSITIVE
+B0814ZY6FP,"Saunde quality is assumed,Value for money,Charging Point Has Some Problem Like Loose Connection.,Sounds like very good👍,...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B09CYTJV3N,"Pathetic amazon delivery service,Decent Indoor Security Camera,Camera used by me,Other than initial hiccups, some (Mi Ho...",PRICE,POSITIVE,False,PACKAGING,NEUTRAL
+B01J8S6X2I,"Awsome quality,Nice item,Better Display Port Cable,Works! GTX1650 Super, DELL 2520D (MST),Value for money,Not Vesa certi...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B08TV2P1N8,"The rebel with a defect,Nice product,Really good product,Awesome charging backup 👍,Value for price,Value for money,Bluet...",PRICE,NEUTRAL,False,PRICE,NEUTRAL
+B08VGDBF3B,"Kids toys,Value for money, good product in this range,Can go for this one,Good,Nice,Ok,Ok,Durable and bigger than my exp...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B0B8SSC5D9,"Good,Worth to buy,Great value for price,Good product,Nice product.,Reliable and worth it!,Much more sturdy and durable t...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B07TC9F7PN,"Worth money,Average,Morden geyser , very nice, value for money,Value for money,Voltage issue after geyser installation,M...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B08CFCK6CW,"Worst product😡,Ok product,Good product 👍,Good. Does the Job,Fitting Issue and Charging issue,Not working.,Superb I love ...",PRICE,NEGATIVE,False,PACKAGING,NEUTRAL
+B00LM4X3XE,"Good,Best Quality product you should go for,Prince Mondal,Very good product,Good quality!,Very dark,It's dark!,Received ...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B09YDFKJF8,"Centre key,Nice phone,Good for Exam preparing students,Center button is not good,Battery runs out quickly,Nokia trusted ...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B09QS8V5N8,"Excellent Phone in the budget segment,Best value for money... But afraid of future MIUI updates.,Don't purchase it as ca...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B09SJ1FTYV,"Perfect fit n finish. But slightly over priced. Overall good and useful.,Screen cover,Amazing product.. I'm very glad af...",PRICE,NEUTRAL,False,PRICE,POSITIVE
+B0BMM7R92G,"Must Buy,Truly value for money at this price point get this type of quality charger cable.,Perfect fit for my Noise Colo...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B07L3NDN24,"Thik thak he,wired,Sound boss,cheap and best temporary speakers,So loud,Bass,BEST QUALITY SPEAKER,Very nice - Nice produ...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B08G8H8DPL,"Good Product,Good,This product is most satisfying product on Amazon,Bajaj Nam hi Kafi hai,Bahut acchi,It does what it's ...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE
+B018SJJ0GE,"Good.,Good product,Worth to have roti maker,Value for money,It is easy to use... time saving,Good value for money,Good,W...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B00DJ5N9VK,"As this was my 2nd order for same product.2nd time jo product aaya uski packing bahut hi kharab thi.,Looks cool and vari...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B07TCN5VR9,"A Good wired headset in budget.,They Work Well and Are Reliable,Volume is not as expected,Good sound but too much of bas...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B08XLR6DSB,"Easy to keep and use,Good for quick fixes,Average product,It's a good Machine,Ok,Make it some more easier,Not so easy,It...",PRICE,NEGATIVE,False,COLOR_DESIGN,NEUTRAL
+B07DFYJRQV,"The price should be less than 500, not a very great product.,Good earphones,Average,Good earphone,Good for common men.,N...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B0188KPKB2,"My sister is very happy with the performance of this item . Good buy and good deal,Product is good,Good,Great product,Go...",PRICE,NEUTRAL,False,PRICE,POSITIVE
+B06Y36JKC3,"Value for money.,Good product,Good Purchase,It’s Nice,Material made of plastic,Broke in first use,Good quality,Low cost ...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B07S9S86BF,"Good Sound,Not bad,Best gaming earphone,Some what satisfied with the boat 242--- 4.5/5,Outstanding fantastic,Good purcha...",PRICE,NEUTRAL,False,PRICE,NEUTRAL
+B09LQQYNZQ,"Great Product,Very good and working very nice,Horrible user experience on account of poor hardware,Not worthy. Laggy som...",PRICE,POSITIVE,False,PRICE,POSITIVE
+B08RHPDNVV,"Value for money,Does the job,Waste of money product,Ok types,Waste product,Good for the price and works well with Tatask...",PRICE,NEGATIVE,False,PACKAGING,NEGATIVE
+B09Y5FZK9N,"Kettle is good but bottle is not good quality,Good,Ok,Bottle is not sturdy; kettle id light but heats fast,Value for mon...",PRICE,NEGATIVE,False,PACKAGING,POSITIVE
+B07X963JNS,"Worth the price,It is good,Not Bad,BATTERY LIFE,It melts the smart watch charger,Very good light weight,Achha laga,Can’t...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B00S9BSJC8,"Beyond expected,Good,Perfect Juicer - Very User Friendly in usage,User friendly and convenient to use for fresh juice,Ex...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B0BBLHTRM9,"Stop working after few days,Ok. Changing every 4 months toomuch,Tap filter,Quality,Doesn't purify water,Very good produc...",PRICE,NEGATIVE,False,PRICE,NEUTRAL
+B088WCFPQF,"Absolutely loving it!,Excellent product,Very nice,Compact way to make coffee,Good one for a Black coffee lover,Excellent...",PRICE,POSITIVE,False,PACKAGING,NEUTRAL
+B09JPC82QC,"DETAILED REVIEW after 3 WEEKS of Usage !!!,Priceworthy.,It's a good product,Good,Vivid picture quality is stunning,SUPER...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B09PDZNSBG,"Useful Product,Good product,Good,Most cutest color travel iron,Good quality product.,Great quality garment steamer,Super...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B094JNXNPV,"Ok cable,three pin with hybrid wire,Sturdy,Nice,Good.,So good,CarPlay Not supported,पैसा वसूल 🙂 - The product seems and ...",PRICE,NEUTRAL,True,COLOR_DESIGN,NEUTRAL
+B09VPH38JS,"Works well enough,Overall good,Performance,Good For Tea , Coffee and Hot water Only...,Yes it's only coal heater,Na,Very...",PRICE,NEUTRAL,False,PACKAGING,NEUTRAL
+B0B2DJDCPX,"Value for money,Nice product,timely delivered with good packeging,Good in quality,Quite nice cable,  Go for it,Good prod...",PRICE,NEUTRAL,False,PACKAGING,POSITIVE
+B00P0R95EA,"Good water heater,Good quality,Good products,Good,Good,Good product,Good product,Brand value - Nice product & good quali...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B01DGVKBC6,"Very good performance,It's been more than a month and it's been working good till now,good quality,Good,Nice one,Excelle...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B09JKNF147,"really good producers,Thompson smart tv remote control,Best for Kodak tv,I love it,Not feather touch,Working fine,Best w...",PRICE,NEUTRAL,False,PRICE,POSITIVE
+B085CZ3SR1,"Nice one,Nice 👍 I'm happy,Best buy in the reasonable price,Great product,product review MI charger!!,MI mobile charger,T...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B08Y5QJTVK,"Very good,Worth the Buy,Good,manufacturing date is old,Great,Good, but not Great,Genuine product,Cr2025 - Very good,Why ...",PRICE,POSITIVE,False,PRICE,POSITIVE
+B009P2LIL4,"very good,Work but front melt after 2 month,Good one,It is durable,Review.,DEFECTIVE PRODUCT,Nice product,Nice product -...",PRICE,NEGATIVE,False,PACKAGING,NEUTRAL
+B08SJVD8QD,"Good,It’s okay,Cheap quality product, not worth,Good and worth for money,Worth buy,Very nice from the seller as well as ...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B00HZIOGXW,"It costs Rs 500 in local electric shop,Good product 👌,It's really a good product, required a better holding to pull it b...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B01NCVJMKX,"Serves the Purpose,GOOD TO USE but price is high,Does the job well,Go for it.,Good product,Very good product and life sa...",PRICE,NEUTRAL,False,PACKAGING,POSITIVE
+B09X1M3DHX,"IFalcon 32inch smart TV,It's good,Good in Smart TV,Better,Smart android tv,Value for money,Meet expectations,Nice produc...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B078JF6X9B,"Serves unlimited hot water instantly,Very good,Go for it,Instant heating,Just go for it.,Best for instant heat water,Ama...",PRICE,POSITIVE,False,PACKAGING,NEUTRAL
+B00OFM6PEO,"Works perfect for connecting my Dslr to ipad & tethering. Seems like a durable cable,H,GOOD,USB,Supar,It's good,Very goo...",PRICE,POSITIVE,False,COLOR_DESIGN,POSITIVE
+B0BF57RN3K,"Worth the money,Good smart watch,the screen does not turn on and off on double tap, for that you have to press the butto...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B07CVR2L5K,"A must have addition to the kitchen.,Easy to use,Superb,Fast and sharp blades...quick work,Good product,Quality of motor...",PRICE,POSITIVE,False,PACKAGING,POSITIVE
+B097R2V1W8,"Received used product requested replacement,Good product,Tiny bomb,Very nice,works well, but its a really small tank,Ver...",PRICE,NEUTRAL,False,COLOR_DESIGN,NEUTRAL
+B08NCKT9FG,"Good Stuff... Recommended!!!,Need better quality,एक मजबूत प्रोडक्ट है,Good,best buy of this cable,Best for,Tough,Nil - G...",PACKAGING,POSITIVE,True,COLOR_DESIGN,POSITIVE
+B09ZDVL7L8,"Good product, Value of money,Basic and Good,Good product for the price range,Best for family of 3,Value for money,Nice,B...",PRICE,NEUTRAL,False,COLOR_DESIGN,POSITIVE

@@ -1,0 +1,78 @@
+{
+  "total_samples": 1417,
+  "train_samples": 1133,
+  "test_samples": 284,
+  "sentiment_distribution": {
+    "POSITIVE": 667,
+    "NEUTRAL": 610,
+    "NEGATIVE": 140
+  },
+  "aspect_distribution": {
+    "PRICE": 1259,
+    "COLOR_DESIGN": 70,
+    "PACKAGING": 65,
+    "CUSTOMER_SERVICE": 15,
+    "PRODUCT_QUALITY": 8
+  },
+  "implicit_distribution": {
+    "false": 1288,
+    "true": 129
+  },
+  "models_comparison": [
+    {
+      "Model": "Logistic Regression",
+      "Acc_Text": 67.96,
+      "Acc_MM": 65.49,
+      "Delta_Acc": -2.46,
+      "F1_Macro_Text": 54.72,
+      "F1_Macro_MM": 51.17,
+      "Delta_F1": -3.55,
+      "F1_Weighted_Text": 65.91,
+      "F1_Weighted_MM": 63.67
+    },
+    {
+      "Model": "Support Vector Machine (SVM)",
+      "Acc_Text": 71.13,
+      "Acc_MM": 62.68,
+      "Delta_Acc": -8.45,
+      "F1_Macro_Text": 60.28,
+      "F1_Macro_MM": 43.88,
+      "Delta_F1": -16.4,
+      "F1_Weighted_Text": 69.59,
+      "F1_Weighted_MM": 59.45
+    },
+    {
+      "Model": "Random Forest",
+      "Acc_Text": 65.85,
+      "Acc_MM": 65.14,
+      "Delta_Acc": -0.7,
+      "F1_Macro_Text": 47.72,
+      "F1_Macro_MM": 47.33,
+      "Delta_F1": -0.38,
+      "F1_Weighted_Text": 62.3,
+      "F1_Weighted_MM": 61.83
+    },
+    {
+      "Model": "Naïve Bayes",
+      "Acc_Text": 51.76,
+      "Acc_MM": 53.17,
+      "Delta_Acc": 1.41,
+      "F1_Macro_Text": 47.87,
+      "F1_Macro_MM": 48.88,
+      "Delta_F1": 1.01,
+      "F1_Weighted_Text": 56.31,
+      "F1_Weighted_MM": 57.5
+    },
+    {
+      "Model": "Multi-Layer Perceptron (MLP)",
+      "Acc_Text": 65.85,
+      "Acc_MM": 64.44,
+      "Delta_Acc": -1.41,
+      "F1_Macro_Text": 60.53,
+      "F1_Macro_MM": 54.36,
+      "Delta_F1": -6.17,
+      "F1_Weighted_Text": 65.23,
+      "F1_Weighted_MM": 63.33
+    }
+  ]
+}

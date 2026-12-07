@@ -1,0 +1,56 @@
+{
+  "acc_aspect_A": 22.89,
+  "acc_aspect_B": 19.01,
+  "joint_acc_A": 13.38,
+  "joint_acc_B": 11.27,
+  "joint_acc_implicit_A": 18.75,
+  "joint_acc_implicit_B": 18.75,
+  "ab_comparison": [
+    {
+      "Điều kiện": "Điều kiện A: Chỉ văn bản (Text-Only)",
+      "Aspect_Accuracy": 22.89,
+      "Sentiment_Macro_F1": 54.77,
+      "Joint_Accuracy": 13.38,
+      "Implicit_Accuracy": 18.75
+    },
+    {
+      "Điều kiện": "Điều kiện B: Đa phương thức (Multimodal VLM)",
+      "Aspect_Accuracy": 19.01,
+      "Sentiment_Macro_F1": 55.49,
+      "Joint_Accuracy": 11.27,
+      "Implicit_Accuracy": 18.75
+    }
+  ],
+  "models": [
+    {
+      "Mô hình": "Logistic Regression",
+      "Accuracy": 67.96,
+      "Macro_F1": 54.72,
+      "Weighted_F1": 65.91
+    },
+    {
+      "Mô hình": "Support Vector Machine (SVM)",
+      "Accuracy": 71.13,
+      "Macro_F1": 60.28,
+      "Weighted_F1": 69.59
+    },
+    {
+      "Mô hình": "Random Forest",
+      "Accuracy": 65.85,
+      "Macro_F1": 47.72,
+      "Weighted_F1": 62.3
+    },
+    {
+      "Mô hình": "Naïve Bayes",
+      "Accuracy": 51.76,
+      "Macro_F1": 47.87,
+      "Weighted_F1": 56.31
+    },
+    {
+      "Mô hình": "Multi-Layer Perceptron (MLP)",
+      "Accuracy": 65.85,
+      "Macro_F1": 60.53,
+      "Weighted_F1": 65.23
+    }
+  ]
+}
